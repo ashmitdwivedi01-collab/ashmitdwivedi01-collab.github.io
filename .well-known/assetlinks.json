@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ashmitdwivedi01_collab.twa",
+      "sha256_cert_fingerprints": [
+        "99:0E:28:75:69:A8:39:F9:43:39:AB:65:26:DD:2E:F4:87:B1:23:8A:49:BD:18:28:4E:79:92:C4:E4:8D:F7:D8"
+      ]
+    }
+  }
+]
